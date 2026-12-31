@@ -7,6 +7,26 @@ La aplicación no reimplementa la lógica del gestor: **consulta el propio catá
 de administración dinámica (DMV) de SQL Server** y presenta esa información con una lectura
 administrativa (umbrales, niveles de riesgo, recomendaciones).
 
+> **English summary** — A web console for monitoring and administering Microsoft SQL Server,
+> built as a team project for the Database Administration course at Universidad Nacional
+> (Costa Rica). It reads SQL Server's system catalog and Dynamic Management Views (DMVs) and
+> turns them into an administrative view across six modules: instance status, query
+> performance and blocking, storage growth, backup risk, security auditing and maintenance
+> (stale statistics, index fragmentation, invalid objects).
+> **Stack:** React + Vite · Spring Boot (Java 17, MVC: Controller → Service → Repository) ·
+> JDBC · T-SQL stored procedures · least-privilege SQL login.
+
+## Capturas
+
+**M1 · Estado de la instancia**
+![Módulo de instancia](docs/capturas/m1-instancia.png)
+
+**M2 · Rendimiento: consultas más costosas, sesiones y bloqueos**
+![Módulo de rendimiento](docs/capturas/m2-rendimiento.png)
+
+**M4 · Respaldos y nivel de riesgo por base de datos**
+![Módulo de respaldos](docs/capturas/m4-respaldos.png)
+
 ---
 
 ## Arquitectura
@@ -267,3 +287,4 @@ catálogo las registra como referencias sin objeto. Se excluyen con
 | [`docs/evidencias-de-pruebas.md`](docs/evidencias-de-pruebas.md) | Casos de prueba, resultados y defectos corregidos |
 | [`docs/bitacora-de-seguimiento.md`](docs/bitacora-de-seguimiento.md) | Registro de avances por integrante |
 | `docs/Presentacion_EIF402_Grupo2.pptx` | Presentación de la exposición |
+
