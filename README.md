@@ -7,12 +7,18 @@ La aplicación no reimplementa la lógica del gestor: **consulta el propio catá
 de administración dinámica (DMV) de SQL Server** y presenta esa información con una lectura
 administrativa (umbrales, niveles de riesgo, recomendaciones).
 
+**Contexto.** El proyecto responde a un caso de estudio: *DataSolutions Costa Rica S.A.*, una
+empresa ficticia con consultas lentas, almacenamiento que crece rápido, poca visibilidad sobre
+sus respaldos y ningún punto central para ver la salud del servidor. El equipo actuó como
+consultor y construyó esta herramienta para centralizar esa información.
+
 > **English summary** — A web console for monitoring and administering Microsoft SQL Server,
 > built as a team project for the Database Administration course at Universidad Nacional
 > (Costa Rica). It reads SQL Server's system catalog and Dynamic Management Views (DMVs) and
 > turns them into an administrative view across six modules: instance status, query
 > performance and blocking, storage growth, backup risk, security auditing and maintenance
-> (stale statistics, index fragmentation, invalid objects).
+> (stale statistics, index fragmentation, invalid objects). It was built for a case study:
+> a fictional company with slow queries, fast storage growth and poor backup visibility.
 > **Stack:** React + Vite · Spring Boot (Java 17, MVC: Controller → Service → Repository) ·
 > JDBC · T-SQL stored procedures · least-privilege SQL login.
 
